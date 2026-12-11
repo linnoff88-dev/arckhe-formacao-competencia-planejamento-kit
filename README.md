@@ -1,6 +1,9 @@
 # Kit Planejar antes de construir
 
-Kit do curso **Planejar antes de construir** (Formação Competência com Agentes · curso 3 de 15, INEMA.CLUB, aberto e gratuito).
+![ARCKHÉ AI](capa/capa.png)
+
+
+Kit do curso **Planejar antes de construir** (Formação Competência com Agentes · curso 3 de 15, ARCKHÉ AI, aberto e gratuito).
 Tudo em Python puro (só a biblioteca padrão), para usar com o Claude Code da sua assinatura. Nenhuma chave de API.
 
 Cada aula é uma tag: `git checkout -f aula3 && git clean -fdq` deixa a pasta como ela está na aula 3 (e apaga o que sobrou das aulas anteriores; faça o seu projeto em outra pasta).
@@ -20,7 +23,7 @@ Cada aula é uma tag: `git checkout -f aula3 && git clean -fdq` deixa a pasta co
 ## Começar
 
 ```bash
-cd ~ && git clone https://github.com/inematds/formacao-competencia-planejamento-kit
+cd ~ && git clone https://github.com/linnoff88-dev/arckhe-formacao-competencia-planejamento-kit
 cd formacao-competencia-planejamento-kit && python3 testes/rodar.py
 ```
 

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kit Planejar antes de construir — ARCKHÉ AI</title>
+<link rel="icon" href="https://linnoff88-dev.github.io/arckhe-formacao-competencia-planejamento-kit/capa/favicon.ico" type="image/x-icon">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Sora,'Segoe UI',system-ui,sans-serif;background:#0a0a14;color:#e8e6e0;min-height:100vh;line-height:1.6}
+.hero{background:radial-gradient(ellipse at 30% 20%,#1a1a2e 0%,#0a0a14 70%);padding:3rem 1.5rem;text-align:center;border-bottom:1px solid #26263a}
+.hero h1{font-size:2.3rem;background:linear-gradient(135deg,#6C67BD,#697B93);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.hero p{color:#AA85B1;margin:1rem auto;max-width:700px}
+.nav{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap;padding:1rem}
+.nav a{color:#697B93;text-decoration:none;padding:.5rem 1rem;border:1px solid #26263a;border-radius:8px}
+.nav a:hover{border-color:#6C67BD;color:#6C67BD}
+.wrap{max-width:860px;margin:0 auto;padding:2rem 1.5rem}
+.wrap h2{color:#6C67BD;font-size:1.3rem;margin:1.8rem 0 .8rem;border-bottom:1px solid #26263a;padding-bottom:.4rem}
+.wrap h3{color:#AA85B1;font-size:1.05rem;margin:1rem 0 .5rem}
+.wrap p{margin:.8rem 0}
+.wrap strong{color:#AA85B1}
+.wrap a{color:#697B93}
+.wrap ul,.wrap ol{margin:.8rem 0 .8rem 1.3rem}
+.wrap li{margin:.4rem 0}
+pre{background:#14141f;border:1px solid #26263a;border-radius:8px;padding:1rem;overflow-x:auto;margin:1rem 0;font-size:.85rem;color:#d8b4fe}
+code{background:#1a1a2e;padding:.1rem .3rem;border-radius:4px;color:#AA85B1;font-size:.9em}
+table{width:100%;border-collapse:collapse;margin:1rem 0;font-size:.88rem}
+th{background:#14141f;color:#6C67BD;text-align:left;padding:.6rem;border:1px solid #26263a}
+td{padding:.6rem;border:1px solid #26263a;color:#c7c2d0}
+img{max-width:100%;height:auto;border-radius:8px;margin:1rem 0}
+.rodape{text-align:center;padding:2rem;color:#6b6880;font-size:.85rem}
+.rodape a{color:#697B93}
+</style>
+</head>
+<body>
+<div class="hero"><h1>Kit Planejar antes de construir</h1><p>Kit do curso Planejar antes de construir (Formação Competência com Agentes · curso 3 de 15, ARCKHÉ AI, aberto e gratuito).</p></div>
+<div class="nav"><a href="https://linnoff88-dev.github.io/arckhe-formacao-competencia-planejamento-kit/">Início</a><a href="https://linnoff88-dev.github.io/arckhe-formacao-competencia-planejamento-kit/guia/">Guia</a></div>
+<div class="wrap">
+<h1>Kit Planejar antes de construir</h1>
+<p>Kit do curso <strong>Planejar antes de construir</strong> (Formação Competência com Agentes · curso 3 de 15, ARCKHÉ AI, aberto e gratuito).</p>
+<p>Tudo em Python puro (só a biblioteca padrão), para usar com o Claude Code da sua assinatura. Nenhuma chave de API.</p>
+<p>Cada aula é uma tag: <code>git checkout -f aula3 && git clean -fdq</code> deixa a pasta como ela está na aula 3 (e apaga o que sobrou das aulas anteriores; faça o seu projeto em outra pasta).</p>
+<table>
+<tr><th>tag</th><th>o que entra</th></tr>
+<tr><th>aula1</th><th>`ferramentas/medir.py` (quanto um setup pesa no contexto), `exemplos/framework-pesado/` e `exemplos/vanilla/`, `prompts/minerar.md`, o projeto de exemplo `exemplos/oficina/`</th></tr>
+<tr><th>aula2</th><th>skill `/plano` (`.claude/skills/plano/`), `ferramentas/checar_plano.py`, `ferramentas/aprovar.py`, planos de exemplo</th></tr>
+<tr><th>aula3</th><th>`ferramentas/plano_html.py` (o plano vira página com abas)</th></tr>
+<tr><th>aula4</th><th>ganchos `ferramentas/ganchos/portao.py` (nada de código antes do OK) e `arquivar.py` (cópia datada de cada plano), ligados em `.claude/settings.json`</th></tr>
+<tr><th>aula5</th><th>skill `/wargame`, `ferramentas/checar_wargame.py`, `ferramentas/versionar.py`, war games de exemplo</th></tr>
+<tr><th>aula6</th><th>`prompts/executar.md` (o executor que começa a frio)</th></tr>
+<tr><th>aula7</th><th>regra `.claude/rules/comentarios.md` e `ferramentas/comentarios.py` (feedback no trecho)</th></tr>
+<tr><th>aula8</th><th>skills `/handoff` e `/prime`, `ferramentas/handoff.py`, `AGENTS.md` + `CLAUDE.md`, `ferramentas/espelhar_skills.py` (Codex), `prompts/migrar.md`, `testes/`</th></tr>
+<tr><th>aula9</th><th>`ferramentas/mala.py` (confere tudo o que o git levaria, pelo nome e pelo conteúdo, para nenhum segredo ir junto)</th></tr>
+</table>
+<h2>Começar</h2>
+<pre>
+cd ~ &amp;&amp; git clone https://github.com/linnoff88-dev/arckhe-formacao-competencia-planejamento-kit
+cd formacao-competencia-planejamento-kit &amp;&amp; python3 testes/rodar.py
+</pre>
+<h2>O processo, do início ao fim</h2>
+<p>1. 🧠 Medir o que o seu setup carrega e minerar um framework sem instalar: <code>python3 ferramentas/medir.py .</code> e o pedido de <code>prompts/minerar.md</code>.</p>
+<p>2. 🧠 Planejar: <code>/plano <o que você quer></code> no Claude Code → <code>planos/<slug>.md</code>.</p>
+<p>3. ⚙️ Conferir a forma do plano: <code>python3 ferramentas/checar_plano.py planos/<slug>.md</code>.</p>
+<p>4. ⚙️ Ler o plano como página: <code>python3 ferramentas/plano_html.py planos/<slug>.md</code> → <code>planos/<slug>.html</code>.</p>
+<p>5. 🧠 Dar o OK (é você quem roda): <code>python3 ferramentas/aprovar.py planos/<slug>.md</code>. O gancho <code>portao.py</code> bloqueia código antes disso; o <code>arquivar.py</code> guarda cada versão do plano em <code>planos/arquivo/</code>.</p>
+<p>6. 🧠 Trabalho arriscado: <code>/wargame <tarefa></code> com o modelo mais forte e esforço alto → <code>war-games/<slug>/wargame.md</code>; conferir com <code>ferramentas/checar_wargame.py</code>.</p>
+<p>7. 🤖 Executar a frio numa sessão nova, com modelo mais barato: <code>claude -p "$(cat prompts/executar.md)" --model haiku --effort low --permission-mode acceptEdits --allowedTools "Bash(cd:*)" "Bash(python3 testes_inscricoes.py)"</code>.</p>
+<p>8. 🧠 Comentar no trecho (<code><!-- @voce: … --></code>) e conferir as respostas: <code>python3 ferramentas/comentarios.py</code>.</p>
+<p>9. 🧠 Fechar a sessão com <code>/handoff <assunto></code> e abrir a próxima com <code>/prime</code>.</p>
+<p>10. ⚙️ Levar as skills para o Codex: <code>python3 ferramentas/espelhar_skills.py</code>.</p>
+<p>11. ⚙️ Levar para outra máquina: <code>python3 ferramentas/mala.py</code> → <code>OK:</code> (olha tudo o que o git levaria, pelo nome e pelo conteúdo), <code>git status</code> para ler o que vai, depois <code>git push</code> para um repositório privado seu (ou <code>git clone voce@outra-maquina:…</code> pela Tailscale) e <code>/prime</code> lá.</p>
+<p>12. ⚙️ Testes do kit, sem modelo: <code>python3 testes/rodar.py</code> → <code>OK: 23 testes</code>.</p>
+</div>
+<div class="rodape">ARCKHÉ AI · <a href="https://github.com/linnoff88-dev/arckhe-formacao-competencia-planejamento-kit">arckhe-formacao-competencia-planejamento-kit</a></div>
+</body>
+</html>
